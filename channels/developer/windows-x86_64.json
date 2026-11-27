@@ -1,14 +1,14 @@
 {
-	"version": "0.25.0",
-	"pub_date": "2026-11-16T20:14:54.459Z",
+	"version": "0.30.0",
+	"pub_date": "2026-11-27T17:09:56.446Z",
 	"platforms": {
 		"windows-x86_64": {
-			"signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMjRGWFdQL21NR3Zselh6cjlaY0hEdW1rQ2FmZVA4MGROVU9LSEZPV1JJc1pXYUQ5Q2hwNE9jcWdsaXI0cENTNDkzRkJqd0lkQkJQeC9oTUwrOW9wTGRzYmt5b1R6Y3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0ODU5NTM5CWZpbGU6SGFkZW5fMC4yNS4wX3g2NC1zZXR1cC5leGUKWWNSOW9OTENwUTRPTCtBNXIxaEp3dHR6VGVKSHQzQkNRWGtxNGRtNDlrR1pHUGhOeFlhMHA1UU94Vjk0MEhDQ2loTDgyYzNrWXppd0VXOHo2Y1lOQ1E9PQo=",
-			"url": "https://github.com/hadgd/haden-release/releases/download/v0.25.0/Haden_0.25.0_x64-setup.exe"
+			"signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMjRGWFdQL21NR2xqQmlrSy9kSDJSQ2JZTXFDNzZvdmF1bVpHOU95YjRJOWx3NjYwVkxyaktJNlJYQzdaQWJDNGM3a1FZc2d3Qmd0V042TDRTWld1UjJReXlpQ25FNEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzk4ODY0CWZpbGU6SGFkZW5fMC4zMC4wX3g2NC1zZXR1cC5leGUKellWMllCK2RIejArcVpSZWsvV3owb1pNNDdPUmltL3RaTC83cDdiZlVXYjl6UTVoM09qVGJmbEIwM2RpZ1JkNkMwTDBBSmpFd3JWOHMrN2I4ZXJQQVE9PQo=",
+			"url": "https://github.com/hadgd/haden-release/releases/download/v0.30.0/Haden_0.30.0_x64-setup.exe"
 		},
 		"windows-x86_64-payload": {
-			"signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMjRGWFdQL21NR3YwRmZFZ2YyY1BBYjNid09rTTAvZjJWN1Q2N2hpUk0zQnJ4ZVhiL21iNjhMQzM1SWQrR2ZKL1FFdkhBSjRuM1liS2thWkVwMkhYRXcvZ3ZFZjJZOGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0ODU5NjAwCWZpbGU6SGFkZW5fMC4yNS4wX3g2NC1wYXlsb2FkLnRhci5negpxMzlRSW9tY3NtQXA4ajZNQkVyZFdabDUyT2psYlowWTFlai9MclVUMlVnREY4QVliMEhDV1hiTVVEVzFjOUwyNVoySVZSbkViQkZxa1hiMFBUK0pDUT09Cg==",
-			"url": "https://github.com/hadgd/haden-release/releases/download/v0.25.0/Haden_0.25.0_x64-payload.tar.gz"
+			"signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMjRGWFdQL21NR295eUNxSDNWTE9iSk1wQUg3V05Ya0lBQ0ppeFVBbnNuanhxTm04dmNXbFRNSElRTzhWeUVENjJjNzRFcnhaaXNUNkVWMVVQOVFUN25rb2tCbVVCUUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzk4OTI2CWZpbGU6SGFkZW5fMC4zMC4wX3g2NC1wYXlsb2FkLnRhci5negpJZVI2OEdSUEoxcHNWQU5Qekdzdi9xaHNvOUJDNEhjbUhJb082SVBCNHFDTUVkaGMxdm1lZko3M2xYWm1zci81WS9pS3QrbzNkSEpOWkZ1UVdtYnVCZz09Cg==",
+			"url": "https://github.com/hadgd/haden-release/releases/download/v0.30.0/Haden_0.30.0_x64-payload.tar.gz"
 		}
 	}
 }
